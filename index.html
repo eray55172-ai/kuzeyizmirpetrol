@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kuzeyizmirpetrol - Aytemiz Bayisi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --primary:#e30613; /* Aytemiz kırmızısı */
+      --accent:#ffb020; /* destek rengi */
+      --bg:#f7fafc;
+      --card:#ffffff;
+      --muted:#6b7280;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:#0f172a;line-height:1.45}
+    .container{max-width:900px;margin:0 auto;padding:24px}
+
+    header{background:var(--primary);color:white;padding:20px;text-align:center}
+    header h1{margin:0;font-size:28px;font-weight:800}
+    header p{margin:6px 0 0;font-size:14px}
+
+    .prices{margin:32px 0;background:var(--card);border-radius:12px;box-shadow:0 6px 20px rgba(12,15,30,0.06);overflow:hidden}
+    .prices h2{margin:0;background:var(--primary);color:white;padding:12px;font-size:20px}
+    table{width:100%;border-collapse:collapse}
+    th,td{padding:14px;text-align:left}
+    tr:nth-child(even){background:#fafafa}
+    th{background:#f0f0f0;text-transform:uppercase;font-size:13px;color:#333}
+
+    .contact{margin:32px 0;padding:20px;background:linear-gradient(90deg, rgba(227,6,19,0.08), rgba(255,176,32,0.06));border-radius:12px}
+    .contact h2{margin-top:0}
+    footer{padding:18px 0;text-align:center;font-size:13px;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Kuzeyizmirpetrol</h1>
+    <p>Aytemiz Bayisi</p>
+  </header>
+
+  <main class="container">
+    <section class="prices">
+      <h2>Güncel Akaryakıt Fiyatları</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Yakıt Türü</th>
+            <th>Fiyat (₺)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>LPG</td><td>24,49</td></tr>
+          <tr><td>Dizel</td><td>51,89</td></tr>
+          <tr><td>Eurodizel</td><td>51,89</td></tr>
+          <tr><td>Benzin</td><td>53,95</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="contact">
+      <h2>İletişim & Adres</h2>
+      <p><strong>Adres:</strong> Zeytindağ Mah. No: 24 Atkıran Mevki Bergama/İzmir <br>(Bergama/İzmir Yolu Ulaştırma Bakanlığı Kantarı Karşısı)</p>
+      <p><strong>Telefon:</strong> +90 (___) ___ __ __</p>
+    </section>
+  </main>
+
+  <footer>
+    © Kuzeyizmirpetrol | Aytemiz Bayisi — Tüm hakları saklıdır.
+  </footer>
+</body>
+</html>
